@@ -1,0 +1,23 @@
+{
+  "name": "dana",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "دانة — لعبة غوص على اللؤلؤ بين الأفرقة، من الجوال",
+  "scripts": {
+    "dev": "node build.mjs --serve",
+    "build": "node build.mjs",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@fontsource-variable/alexandria": "^5.3.1",
+    "@fontsource/rakkas": "^5.3.1",
+    "@supabase/realtime-js": "^2.121.0",
+    "esbuild": "^0.28.2",
+    "harfbuzzjs": "^1.6.4",
+    "lucide-preact": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "preact": "^11.3.0",
+    "uqr": "^0.1.3"
+  }
+}
